@@ -42,6 +42,12 @@ header .wrap{height:86px}
 h1{font-size:clamp(48px,4.97vw,85px);line-height:1.035;letter-spacing:-.063em;margin:26px 0 24px}
 .address{gap:9px;font-size:clamp(18px,1.47vw,26px);letter-spacing:-.025em}
 .address .icon{color:var(--rust);width:24px;height:24px}
+.promise{font-size:clamp(17px,1.35vw,23px);line-height:1.4;max-width:30ch;margin-bottom:18px;color:var(--slate)}
+.terms{border-bottom:1px solid var(--line)}
+.copy b{font-weight:700}
+.map-link{color:var(--rust);font-weight:650;text-decoration:underline;text-underline-offset:4px}
+#map .desk{fill:#fff7;stroke:#18263977;stroke-width:3}
+#map.bare .desk{display:none}
 .steps{gap:clamp(15px,2.1vw,34px);margin-top:44px}
 .action{display:inline-flex;justify-content:center;gap:24px;font-weight:670;font-size:16px;background:var(--rust);color:white;min-height:58px;padding:14px 24px;border-radius:5px;transition:background .18s}
 .action:hover{color:white;background:#953720}
@@ -79,6 +85,9 @@ h1{font-size:clamp(48px,4.97vw,85px);line-height:1.035;letter-spacing:-.063em;ma
 .viewport.zoom{aspect-ratio:1600/1295}
 .zoom #map{width:220%}
 .zoom-toggle{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 5px;margin-left:auto;font-size:14px;font-weight:650}
+.desk-toggle{margin-left:auto;min-height:40px;font-size:14px;font-weight:650}
+.desk-toggle:hover{color:var(--rust)}
+.desk-toggle+.zoom-toggle{margin-left:12px}
 .zoom-toggle .icon{width:19px}
 .zoom-toggle:hover{color:var(--rust)}
 #detail .single:after{display:none}
@@ -98,6 +107,8 @@ h1{font-size:clamp(48px,4.97vw,85px);line-height:1.035;letter-spacing:-.063em;ma
 #map polygon[id][aria-pressed=true]{fill:var(--rust)}
 #map polygon[id]:focus-visible{outline:none;stroke:#006cb7;stroke-width:10}
 #map text{font-size:40px;text-anchor:middle;font-weight:720;fill:var(--blue)}
+#map .small{font-size:27px;font-weight:650}
+#map .enter{fill:none;stroke:var(--rust);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
 #map .chosen text{fill:white}
 #map .chosen .pin{fill:white}
 #map .chosen .lens{fill:var(--rust)}
@@ -174,7 +185,7 @@ dialog .close:hover{background:white}
  .fact .icon{margin-top:2px;width:29px}.fact dt{font-size:clamp(22px,6vw,32px)}.fact dd{font-size:12px;margin-top:5px}
  .section{padding-block:46px}.section-head{flex-direction:column;align-items:start;margin-bottom:16px;gap:18px}
  .pick{width:100%;min-width:0}.pick select{font-size:16px;padding-block:11px}
- .drawing{padding:14px}.legend{margin-top:8px;font-size:12px;gap:6px}.legend .dot.selected{margin-left:6px}.zoom-toggle{font-size:12px;gap:3px;padding:0}
+ .drawing{padding:14px}.legend{margin-top:8px;font-size:12px;gap:6px}.legend .dot.selected{margin-left:6px}.zoom-toggle,.desk-toggle{font-size:12px;gap:3px;padding:0}#map .small{font-size:29px}.desk-toggle{margin-left:0;flex-basis:45%;text-align:left}
  #map text{font-size:48px}#map .wide text{font-size:56px}
  .viewport.zoom #map{width:265%}
 .tour{gap:16px}
@@ -222,6 +233,7 @@ dialog .close:hover{background:white}
    <div class="intro">
     <p class="eyebrow">Продажа от собственника</p>
     <h1>Офис в центре<br>Казани</h1>
+    <p class="promise">Готовые залы, переговорные и кухня для команды примерно на 60 человек</p>
     <p class="address"><svg class="icon"><use href="#location"/></svg>Пушкина, 46 · 4-й этаж из 6</p>
     <div class="steps">
      <a class="action" href="#visit">Записаться на показ<svg class="icon"><use href="#diagonal"/></svg></a>
@@ -243,7 +255,7 @@ dialog .close:hover{background:white}
   <div class="facts" aria-label="Характеристики офиса">
    <div class="fact"><svg class="icon"><use href="#area"/></svg><dl><dt>458,4 м²</dt><dd>Площадь офиса</dd></dl></div>
    <div class="fact"><svg class="icon"><use href="#outdoor"/></svg><dl><dt>23,18 м²</dt><dd>Площадь террасы</dd></dl></div>
-   <div class="fact"><svg class="icon"><use href="#people"/></svg><dl><dt>Около 60</dt><dd>рабочих мест по&nbsp;плану расстановки</dd></dl></div>
+   <div class="fact"><svg class="icon"><use href="#people"/></svg><dl><dt>Около 60</dt><dd>рабочих мест, расстановка есть на&nbsp;плане</dd></dl></div>
    <div class="fact"><svg class="icon"><use href="#height"/></svg><dl><dt>3,02 м</dt><dd>Высота помещений по&nbsp;техпаспорту</dd></dl></div>
   </div>
   <section id="plan" class="section">
@@ -263,9 +275,9 @@ dialog .close:hover{background:white}
 <polygon class="room meet" id="room-427" data-name="Переговорная" data-area="12.63" points="707,471 920,471 920,640 707,640"/>
 <polygon class="room meet" id="room-428" data-name="Переговорная" data-area="11.06" points="1036,486 1230,486 1230,640 1036,640"/>
 <polygon class="room meet" id="room-413" data-name="Переговорная" data-area="5.59" points="610,748 706,748 706,733 739,733 739,870 610,870"/>
-<polygon class="room meet" id="room-410" data-name="Кабинка" data-area="2.64" points="843,735 913,735 913,840 843,840"/>
-<polygon class="room meet" id="room-411" data-name="Кабинка" data-area="1.95" points="843,846 913,846 913,923 843,923"/>
-<polygon class="room meet" id="room-425" data-name="Кабинка" data-area="3.07" points="313,26 376,26 376,162 313,162"/>
+<polygon class="room meet" id="room-410" data-name="Комната для звонков" data-area="2.64" points="843,735 913,735 913,840 843,840"/>
+<polygon class="room meet" id="room-411" data-name="Комната для звонков" data-area="1.95" points="843,846 913,846 913,923 843,923"/>
+<polygon class="room meet" id="room-425" data-name="Комната для звонков" data-area="3.07" points="313,26 376,26 376,162 313,162"/>
 <polygon class="room shared" id="room-403" data-name="Гардероб" data-area="9.0" points="924,748 1060,748 1060,935 924,935"/>
 <polygon class="room terrace" id="room-424" data-name="Терраса" data-area="23.18" points="2,50 290,50 290,360 2,360"/>
 <polygon class="room hall" id="room-422" data-name="Коридор" data-area="9.52" points="313,171 374,171 374,626 313,626"/>
@@ -282,7 +294,7 @@ dialog .close:hover{background:white}
 <polygon class="room wc" id="room-405" data-name="Санузел" data-area="2.01" points="1134,748 1227,748 1227,808 1134,808"/>
 <polygon class="room wc" id="room-406" data-name="Санузел" data-area="1.65" points="1134,818 1227,818 1227,868 1134,868"/>
 <polygon class="room wc" id="room-407" data-name="Санузел" data-area="1.94" points="1134,878 1227,878 1227,935 1134,935"/>
-<polygon class="room common" id="room-401" data-name="Холл" data-area="7.2" points="1238,650 1385,650 1385,791 1238,791"/>
+<polygon class="room common" id="room-401" data-name="Лифтовый холл" data-area="7.2" points="1238,650 1385,650 1385,791 1238,791"/>
 <polygon class="room common" id="room-430" data-name="Помещение у входа" data-area="3.4" points="1391,650 1469,650 1469,777 1391,787"/>
 <polygon class="room common" id="room-431" data-name="Подсобное" data-area="3.44" points="1477,650 1559,650 1559,766 1477,776"/>
 <polygon class="room stairs" id="room-419" data-name="Лестница" data-area="16.47" points="328,635 501,635 501,928 351,928"/>
@@ -337,8 +349,10 @@ dialog .close:hover{background:white}
 <line class="win" x1="450" y1="1261" x2="534" y2="1245"/>
 <line class="win" x1="617" y1="1229" x2="702" y2="1212"/>
 <line class="win" x1="780" y1="1197" x2="864" y2="1181"/>
+<g aria-hidden="true" pointer-events="none"><rect class="desk" x="465" y="30" width="80" height="144"/><rect class="desk" x="656" y="30" width="80" height="144"/><rect class="desk" x="808" y="30" width="39" height="144"/><rect class="desk" x="449" y="294" width="80" height="218"/><rect class="desk" x="621" y="294" width="39" height="145"/><rect class="desk" x="750" y="294" width="80" height="145"/><rect class="desk" x="1067" y="104" width="80" height="218"/><rect class="desk" x="1258" y="104" width="80" height="218"/><rect class="desk" x="1329" y="463" width="230" height="76"/><rect class="desk" x="1090" y="530" width="138" height="64"/><rect class="desk" x="14" y="450" width="152" height="76"/><rect class="desk" x="14" y="620" width="152" height="76"/><rect class="desk" x="14" y="792" width="152" height="37"/><rect class="desk" x="14" y="829" width="230" height="37"/><rect class="desk" x="1095" y="1030" width="132" height="44"/><rect class="desk" x="614" y="785" width="81" height="42"/><polygon class="desk" points="421,1113 500,1099 530,1238 452,1256"/><polygon class="desk" points="622,1074 701,1059 731,1200 653,1214"/><polygon class="desk" points="791,1043 831,1035 859,1174 820,1182"/><text class="small" x="414" y="800">Лестница</text><text class="small" x="1490" y="205">Лестница</text><text class="small" x="1310" y="846">Лифт</text><path class="enter" d="M1302 709h-66m22-20-22 20 22 20"/><text class="small" x="1312" y="765">Вход</text></g>
 </svg></div>
      <div class="legend"><span class="dot"></span>Есть фото<span class="dot selected"></span>Ваш выбор
+      <button type="button" class="desk-toggle" aria-pressed="true" aria-controls="map">Скрыть столы</button>
       <button type="button" class="zoom-toggle" aria-pressed="false" aria-controls="map"><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg><span>Увеличить</span></button>
      </div>
     </div>
@@ -357,24 +371,25 @@ dialog .close:hover{background:white}
      </div>
      <div class="info align"><h3 id="name"></h3><span id="size"></span></div>
      <p id="description"></p>
-     <p class="disclaimer" hidden>Пример расстановки. Мебель в продажу не входит.</p>
+     <p class="disclaimer" hidden>Мебель в продажу не входит.</p>
     </div>
    </div>
-   <p class="fine">На схеме указаны площади по плану расстановки. Площадь офиса по документам составляет 458,4 м². Площадь террасы указана отдельно.</p>
+   <p class="fine">На схеме показаны площади комнат и расстановка на 63 рабочих места. Площадь офиса по документам составляет 458,4 м². Площадь террасы указана отдельно.</p>
   </section>
  </div>
  <section class="dark section" id="inside">
   <div class="interior wrap">
    <figure>
-    <img src="foto/0217.webp" alt="Коридор со стеклянными дверями кабинок и проход в нижний зал">
+    <img src="foto/0217.webp" alt="Коридор со стеклянными дверями комнат для звонков и проход в нижний зал">
     <figcaption>Мебель в продажу не входит</figcaption>
    </figure>
    <div>
     <h2>Как устроен офис</h2>
     <dl class="specs">
      <div><dt>Рабочие залы</dt><dd>Окна большого зала выходят на две стороны, левого — на три. В нижний зал ведёт отдельная дверь из коридора.</dd></div>
-     <div><dt>Для встреч</dt><dd>Три переговорные со стеклянными перегородками и три кабинки для звонков.</dd></div>
+     <div><dt>Для встреч</dt><dd>Три переговорные со стеклянными перегородками и три комнаты для звонков.</dd></div>
      <div><dt>Кондиционеры</dt><dd>Система Dantex VRF с 13 внутренними блоками.</dd></div>
+     <div><dt>Отделка</dt><dd>В залах ковролин, открытый потолок и подвесной свет. Одна стена большого зала кирпичная.</dd></div>
      <div><dt>Терраса</dt><dd>Из коридора можно выйти на террасу площадью 23,18&nbsp;м².</dd></div>
      <div><dt>На этаже</dt><dd>Кухня, гардероб и два блока санузлов.</dd></div>
     </dl>
@@ -382,12 +397,21 @@ dialog .close:hover{background:white}
   </div>
  </section>
  <div class="wrap">
+  <section class="row terms" id="terms">
+   <div><p class="eyebrow">Условия</p><h2>Что важно знать</h2></div>
+   <div class="copy">
+    <p><b>В офисе сейчас работает арендатор.</b> Срок освобождения обсудим при разговоре.</p>
+    <p><b>Офис продаётся без мебели.</b> Столы и кресла на фото показывают, как можно расставить рабочие места.</p>
+   </div>
+  </section>
   <section class="row" id="building">
    <div><p class="eyebrow">Здание</p><h2>Пушкина, 46</h2></div>
    <div class="copy">
+    <p>До входа на станцию метро «Площадь Габдуллы Тукая» около 11 минут пешком. Рядом Ленинский сад.</p>
+    <p><a class="map-link" href="https://yandex.ru/maps/?text=%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0%2C%2046" target="_blank" rel="noopener noreferrer">Открыть на карте</a></p>
     <p>Офис занимает часть четвёртого этажа. В здании шесть этажей общей площадью 3&nbsp;268&nbsp;м².</p>
     <p>Зданием управляет товарищество собственников недвижимости.</p>
-    <p>В офисе есть арендатор. Офис продаётся без мебели.</p>
+    
    </div>
   </section>
  </div>
@@ -409,7 +433,7 @@ dialog .close:hover{background:white}
  <div class="align">
   <div aria-live="polite">
    <div class="caption"><span class="count"></span><span class="title"></span></div>
-   <p class="disclaimer" hidden>Пример расстановки. Мебель в продажу не входит.</p>
+   <p class="disclaimer" hidden>Мебель в продажу не входит.</p>
   </div>
   <div class="controls">
    <button class="round prev" aria-label="Предыдущее фото"><svg class="icon"><use href="#arrow"/></svg></button>
@@ -427,7 +451,7 @@ const rooms = [...plan.querySelectorAll('polygon[id]')];
 const number = el => el.id.slice(5);
 const area = el => +el.dataset.area ? el.dataset.area.replace('.', ',') + ' м²' : '';
 const photos = {
-  426:[207,206,216,214], 423:[209,212], 420:[208,218,219],
+  426:[207,206,214,216], 423:[209,212], 420:[208,218,219],
   421:[210], 412:[217], 411:[220], 408:[215], 403:[211], 415:[213]
 };
 const captions = {
@@ -435,19 +459,19 @@ const captions = {
   207:'Большой зал с окнами слева и стеклянной перегородкой справа',
   208:'Нижний зал со стороны входа', 209:'Левый зал с окнами на три стороны',
   210:'Проход к левому залу', 211:'Гардероб и проход на кухню',
-  212:'Пример расстановки столов в левом зале',213:'Санузел с раковиной',
+  212:'Рабочие столы в левом зале',213:'Санузел с раковиной',
   214:'Столы у окон большого зала',215:'Кухня с обеденным столом',
-  216:'Большой зал с рабочими столами',217:'Коридор с кабинками',
+  216:'Большой зал с рабочими столами',217:'Коридор с комнатами для звонков',
   218:'Рабочие столы в нижнем зале у окна',219:'Нижний зал со стороны двери',
-  220:'Кабинка для звонков со стеклянной дверью'
+  220:'Комната для звонков со стеклянной дверью'
 };
 const descriptions = {
   424:'Выход на террасу из коридора рядом с левым залом.',
   426:'Окна выходят на две стороны. По плану расстановки здесь 40 рабочих мест.',
   423:'Окна выходят на три стороны. По плану расстановки здесь 13 рабочих мест.',
   420:'Из коридора в зал ведёт отдельная дверь. По плану расстановки здесь 10 рабочих мест.',
-  421:'Коридор ведёт в левый зал.',412:'По пути в нижний зал находятся две кабинки для звонков.',
-  411:'Кабинка для звонков рядом с нижним залом.',408:'Вход на кухню через гардероб.',
+  421:'Коридор ведёт в левый зал.',412:'По пути в нижний зал находятся две комнаты для звонков.',
+  411:'Комната для звонков рядом с нижним залом.',408:'Вход на кухню через гардероб.',
   403:'Гардероб у входа в офис.',415:'Санузел рядом с лестницей.'
 };
 const furniture = new Set([209,211,212,214,215,216,217,218,219,220]);
@@ -456,7 +480,7 @@ const cover = get('#cover');
 const detail = get('#room-photo');
 let current = '426';
 let opened;
-const galleries = new Map([[cover,{list:[206,207,208,210],index:0}],[detail,{list:[],index:0}]]);
+const galleries = new Map([[cover,{list:[206,207,208,215],index:0}],[detail,{list:[],index:0}]]);
 function render(view) {
   const {list,index} = galleries.get(view);
   const id = list[index];
@@ -466,7 +490,7 @@ function render(view) {
   view.classList.toggle('portrait',[211,213,217].includes(id));
   view.querySelector('.count').textContent = list.length===1 ? '' : pad(index+1)+' / '+pad(list.length);
   view.querySelector('.controls').hidden = list.length===1;
-  if (view===cover) view.querySelector('.title').textContent = ['Большой зал','Большой зал','Нижний зал','Коридор'][index];
+  if (view===cover) view.querySelector('.title').textContent = ['Большой зал','Большой зал','Нижний зал','Кухня. Мебель в продажу не входит'][index];
   if (view===detail) {
     view.classList.toggle('single', list.length===1);
     get('#detail .disclaimer').hidden = !furniture.has(id);
@@ -521,7 +545,7 @@ render(cover);
 const spots = {
   426:[880,202,'Большой зал'],423:[159,637,'Левый зал'],420:[641,1068,'Нижний зал'],
   408:[1071,1012,'Кухня'],403:[992,842],415:[557,870],411:[878,883],412:[790,828],421:[540,573],
-  424:[143,210,'Терраса'],427:[814,558,'427'],428:[1133,564,'428'],413:[675,805,'413']
+  424:[143,210,'Терраса'],427:[814,558,'Встречи'],428:[1133,564,'Встречи'],413:[675,805,'']
 };
 const ns = plan.namespaceURI;
 function draw(parent,type,attr) {
@@ -607,6 +631,17 @@ choose.onchange=()=>{
   selectRoom(choose.value);
   center(get('#room-'+current));
 };
+get('.desk-toggle').onclick=e=>{
+  const off=plan.classList.toggle('bare');
+  e.currentTarget.setAttribute('aria-pressed',String(!off));
+  e.currentTarget.textContent=off?'Показать столы':'Скрыть столы';
+};
+// На узком экране фото ниже плана: после выбора комнаты подводим к нему.
+const reveal=()=>{
+  if(!matchMedia('(max-width:760px)').matches) return;
+  get('#detail').scrollIntoView({block:'center'});
+};
+rooms.forEach(room=>room.addEventListener('click',reveal));
 options();
 selectRoom(current);
 </script>
