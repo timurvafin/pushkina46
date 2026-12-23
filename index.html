@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="theme-color" content="#f8f7f3">
+<title>Офис 458,4 м² в центре Казани · Пушкина, 46</title>
+<style>
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/manrope-cyrillic-wght-normal.woff2) format("woff2");font-weight:200 800;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+:root{--paper:#f8f7f3;--blue:#182639;--rust:#b8462d;--line:#d6d7d3;--slate:#545f6b;--gutter:clamp(24px,5vw,90px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);font:500 16px/1.5 Manrope,sans-serif;color:var(--blue);-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+button,select,a{color:inherit;font:inherit;touch-action:manipulation}
+button,a,select{cursor:pointer}
+button{border:0;padding:0;background:transparent}
+a{text-decoration:none}
+a:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #1373ba;outline-offset:4px}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2,h3{line-height:1.07;font-weight:640;letter-spacing:-.048em}
+h2{font-size:clamp(38px,3.9vw,68px)}
+h3{font-size:clamp(24px,2.1vw,34px)}
+.wrap{width:min(calc(100% - 2 * var(--gutter)),1540px);margin-inline:auto}
+.align,.brand,.action,.controls,.nav,.address,.eyebrow,.caption,.steps,.legend{display:flex;align-items:center}
+.align{justify-content:space-between;gap:20px}
+.icon{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.65}
+header{border-bottom:1px solid var(--line)}
+header .wrap{height:86px}
+.brand{gap:13px;font-size:23px;font-weight:780;letter-spacing:-.055em;white-space:nowrap}
+.mark{width:40px;height:42px;color:var(--rust);fill:currentColor}
+.nav{gap:clamp(20px,2.9vw,50px);font-size:15px;font-weight:630}
+.hero{display:grid;grid-template-columns:40.8% 59.2%;align-items:center;padding-block:clamp(30px,3.2vw,62px)}
+.intro{padding:18px 20px 18px 0}
+.eyebrow{font-size:12px;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);gap:13px;font-weight:780}
+.eyebrow:before{content:"";width:35px;height:2px;background:currentColor}
+h1{font-size:clamp(48px,4.97vw,85px);line-height:1.035;letter-spacing:-.063em;margin:26px 0 24px}
+.address{gap:9px;font-size:clamp(18px,1.47vw,26px);letter-spacing:-.025em}
+.address .icon{color:var(--rust);width:24px;height:24px}
+.steps{gap:clamp(15px,2.1vw,34px);margin-top:44px}
+.action{display:inline-flex;justify-content:center;gap:24px;font-weight:670;font-size:16px;background:var(--rust);color:white;min-height:58px;padding:14px 24px;border-radius:5px;transition:background .18s}
+.action:hover{color:white;background:#953720}
+.jump{display:inline-flex;align-items:center;gap:9px;font-weight:650;font-size:15px}
+.jump .icon{width:18px}
+.viewer{position:relative;isolation:isolate;overflow:hidden;border-radius:8px;background:#dfe4e6;aspect-ratio:1.5;touch-action:pan-y pinch-zoom}
+.viewer img,.interior img{display:block;width:100%;height:100%;object-fit:cover}
+.viewer img{object-position:center 48%}
+.viewer:after{content:"";position:absolute;inset:auto 0 0;height:30%;pointer-events:none;background:linear-gradient(transparent,#0c131dc9);z-index:1}
+.controls{gap:9px}
+.round{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;background:#101c2b40;border:1px solid #fffa;transition:background .2s,color .2s}
+.round:hover,.round:focus-visible{background:white;color:var(--blue)}
+.prev .icon{transform:rotate(180deg)}
+.expand{position:absolute;z-index:2;top:20px;right:20px;background:#101c2b66}
+.photo-bar{position:absolute;bottom:22px;left:26px;right:24px;color:white;z-index:2;gap:10px}
+.caption{font-size:15px;font-weight:600;gap:16px;letter-spacing:-.01em}
+.count{font-size:14px;font-weight:660;letter-spacing:.05em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.caption .count{padding-right:16px;border-right:1px solid #fff8}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding-block:34px}
+.fact{display:flex;align-items:center;gap:clamp(15px,1.6vw,34px);padding-inline:clamp(15px,3vw,56px) 10px;border-left:1px solid var(--line)}
+.fact:first-child{border:0;padding-left:0}
+.fact .icon{width:clamp(37px,3.55vw,62px);height:auto;aspect-ratio:1;color:var(--rust);stroke-width:1.5}
+.fact dt{font-size:clamp(29px,2.56vw,46px);font-weight:650;line-height:1.12;letter-spacing:-.05em}
+.fact dd{color:var(--slate);font-size:14px;margin-top:7px;line-height:1.35}
+.section{padding-block:clamp(65px,6.2vw,112px)}
+.section-head{align-items:flex-end;margin-bottom:35px}
+.lead{margin-top:14px;color:var(--slate);font-size:17px}
+.pick{position:relative;min-width:275px}
+.pick select{border:1px solid #bfc5c8;background:transparent;border-radius:4px;padding:13px 44px 13px 17px;font-size:15px;font-weight:650;appearance:none;width:100%}
+.pick .icon{position:absolute;right:15px;top:50%;transform:translateY(-50%) rotate(90deg);pointer-events:none;width:18px}
+.tour{display:grid;grid-template-columns:1fr 1.04fr;gap:clamp(32px,4vw,70px);align-items:start}
+.drawing{min-width:0;padding:28px 28px 18px;background:#eeeee9;border-radius:8px}
+.viewport{width:100%;overflow:auto;overscroll-behavior:contain}
+#map{display:block;width:100%}
+.viewport.zoom{aspect-ratio:1600/1295}
+.zoom #map{width:220%}
+.zoom-toggle{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 5px;margin-left:auto;font-size:14px;font-weight:650}
+.zoom-toggle .icon{width:19px}
+.zoom-toggle:hover{color:var(--rust)}
+#detail .single:after{display:none}
+
+#map .wall-filler{fill:#d8dcdd;pointer-events:none}
+
+#map .wall{fill:var(--blue)}
+#map .room{fill:#fff}
+#map .work{fill:#edd3c9}
+#map .shared{fill:#eadfcf}
+#map .meet{fill:#bdcedc}
+#map .stairs,#map .common{fill:#d8dcdd}
+#map .terrace{fill:#d9e2dd;stroke:var(--blue);stroke-width:5;stroke-dasharray:12 8;pointer-events:all}
+#map .win{stroke:#80b2c5;stroke-width:10}
+#map polygon[id]{cursor:pointer;transition:fill .16s}
+#map polygon[id]:hover{fill:#df977b}
+#map polygon[id][aria-pressed=true]{fill:var(--rust)}
+#map polygon[id]:focus-visible{outline:none;stroke:#006cb7;stroke-width:10}
+#map text{font-size:40px;text-anchor:middle;font-weight:720;fill:var(--blue)}
+#map .chosen text{fill:white}
+#map .chosen .pin{fill:white}
+#map .chosen .lens{fill:var(--rust)}
+#map .pin{fill:var(--blue)}
+#map .lens{fill:white}
+#map .tag,#map rect,#map line{pointer-events:none}
+.legend{font-size:13px;gap:8px;margin-top:18px;color:var(--slate);flex-wrap:wrap}
+.dot{width:10px;height:10px;background:var(--blue);border-radius:100%}
+.dot.selected{background:var(--rust);margin-left:13px;border-radius:1px}
+#detail{min-width:0}
+#detail .viewer{aspect-ratio:1.59}
+#detail .portrait{background:#101b2c}
+.portrait img{object-fit:contain}
+#detail .portrait:after{display:none}
+.info{margin-top:22px;gap:12px}
+.info span{font-size:clamp(23px,2vw,35px);letter-spacing:-.04em;color:var(--rust);font-weight:650;white-space:nowrap}
+#description{margin-top:12px;max-width:56ch}
+.disclaimer{margin-top:10px;font-size:14px;font-weight:720;color:var(--rust)}
+.empty{background:#e7ebed;aspect-ratio:1.59;display:grid;place-content:center;text-align:center;gap:12px;border-radius:8px;color:#4f6173}
+.empty .icon{margin:auto;width:40px;height:40px;stroke-width:1}
+.fine{margin-top:22px;font-size:14px;color:var(--slate)}
+.dark{background:var(--blue);color:var(--paper)}
+.interior,.row,.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,120px);align-items:center}
+.interior figure{position:relative}
+.interior img{aspect-ratio:1.27;border-radius:7px}
+.interior figcaption{position:absolute;bottom:16px;left:16px;right:16px;font-size:13px;color:white;width:fit-content;padding:7px 11px;background:#101d2adb;border-radius:3px}
+.specs{margin-top:32px}
+.specs div{display:grid;grid-template-columns:36% 1fr;gap:10px;padding-block:18px;border-top:1px solid #ffffff45}
+.specs dt{color:#b1c2ce}
+.specs dd{font-weight:600}
+.row{padding-block:clamp(46px,5vw,92px);align-items:start}
+.row h2{margin-top:15px}
+.copy{font-size:clamp(18px,1.45vw,24px);letter-spacing:-.02em}
+.copy p+p{margin-top:16px}
+footer{background:#e4e9eb}
+.contact{padding-block:64px}
+.contact h2{font-size:clamp(40px,4.1vw,76px)}
+.placeholder{font-size:17px;max-width:43ch}
+.end{border-top:1px solid #c0c8cd;padding-block:24px;font-size:14px}
+.end a{display:flex;align-items:center;gap:8px}
+.end .icon{transform:rotate(-90deg)}
+dialog{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#101a28;color:white}
+dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:22px}
+dialog::backdrop{background:#101a28}
+dialog img{width:100%;height:100%;min-height:0;object-fit:contain;touch-action:pan-y pinch-zoom}
+dialog .align{width:min(100%,1000px);padding-top:16px}
+dialog .disclaimer{color:#fff1dd}
+dialog .close{position:absolute;right:20px;top:20px;background:#101a28cc}
+dialog .close:hover{background:white}
+@media(max-width:1140px){
+ .steps{flex-wrap:wrap;gap:16px;margin-top:28px}.jump{font-size:14px}.action{padding:13px 17px;gap:14px;font-size:15px;min-height:52px}
+ h1{font-size:5vw}.fact{padding-left:20px}.fact:first-child{padding-left:0}
+ .hero .viewer{aspect-ratio:1.33}.intro{padding-block:0}.specs div{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:930px){
+ .nav{gap:16px;font-size:14px}.intro{padding-right:8px}.steps{align-items:start;flex-direction:column}.facts{grid-template-columns:repeat(2,1fr);row-gap:28px}
+ .fact:nth-child(3){border:0;padding-left:0}.fact{padding-left:28px}.hero .viewer{aspect-ratio:1.12}
+ .eyebrow{font-size:10px;gap:9px}.eyebrow:before{width:24px}h1{margin:19px 0}
+ .tour{gap:20px}.drawing{padding:16px}.section-head{gap:14px}.lead{font-size:16px}
+ .caption{gap:8px;font-size:14px}.caption .count{padding-right:8px}.photo-bar{left:15px;right:15px;bottom:15px}
+}
+@media(max-width:760px){
+ :root{--gutter:20px}
+ header .wrap{height:68px}.mark{width:32px;height:34px}.brand{font-size:20px;gap:9px}
+ .nav a:not([href="#visit"]){display:none}.nav a{padding-block:10px}.hero,.tour,.row,.interior,.contact{grid-template-columns:100%}
+ .hero{gap:27px;padding-block:34px 24px}.intro{padding:0}.eyebrow{font-size:10.5px;letter-spacing:.12em}
+ h1{font-size:clamp(38px,11.35vw,65px);margin:16px 0;line-height:1.045}
+ .address{font-size:17px;gap:6px}.address .icon{width:20px;height:20px}
+ .steps{margin-top:23px;flex-direction:row;align-items:center;gap:20px}.action{font-size:14px;min-height:50px;gap:14px;padding:12px 16px}
+ .jump{gap:6px}.hero .viewer,#detail .viewer,.empty{aspect-ratio:1.33}.viewer{border-radius:5px}
+ .expand{top:12px;right:12px}.round{width:41px;height:41px}.controls{gap:7px}
+ .caption{font-size:13px;gap:10px}.count{font-size:12px}.photo-bar{left:14px;right:12px;bottom:12px}
+ .facts{padding-block:23px;row-gap:24px}.fact{gap:10px;padding:0 4px 0 16px;align-items:start}
+ .fact .icon{margin-top:2px;width:29px}.fact dt{font-size:clamp(22px,6vw,32px)}.fact dd{font-size:12px;margin-top:5px}
+ .section{padding-block:46px}.section-head{flex-direction:column;align-items:start;margin-bottom:16px;gap:18px}
+ .pick{width:100%;min-width:0}.pick select{font-size:16px;padding-block:11px}
+ .drawing{padding:14px}.legend{margin-top:8px;font-size:12px;gap:6px}.legend .dot.selected{margin-left:6px}.zoom-toggle{font-size:12px;gap:3px;padding:0}
+ #map text{font-size:48px}#map .wide text{font-size:56px}
+ .viewport.zoom #map{width:265%}
+.tour{gap:16px}
+ h2{font-size:36px}.lead{margin-top:10px;font-size:15px}.info{margin-top:16px}.info span{font-size:21px}
+ #description{font-size:15px}.fine{font-size:13px}.interior figure{order:2}.interior img{aspect-ratio:1.22}
+ .specs{margin-top:24px}.specs div{padding-block:13px}.row,.contact,.interior{gap:23px}.contact{padding-block:46px}
+ .copy,.placeholder{font-size:17px}.contact h2{font-size:36px}.end{font-size:12px}
+ dialog[open]{padding:12px}
+}
+@media(max-width:377px){
+ :root{--gutter:15px}.steps{gap:12px}.jump{font-size:13px}.action{gap:7px;padding-inline:12px}
+ .fact .icon{width:24px}.fact{gap:7px;padding-left:9px}.fact dt{font-size:20px}.caption{font-size:12px}
+ .brand{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+ <symbol id="mark" viewBox="0 0 44 44">
+  <path d="M1 39V11L23 2v37h-5V9L6 14v25zm8 0V16l6-2.5V39zm17 0V3l16 7v29h-5V13l-6-2.5V39z"/>
+ </symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+ <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+ <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+ <symbol id="large" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+ <symbol id="photo" viewBox="0 0 24 24"><path d="M3 6.5h4L9 4h6l2 2.5h4a1 1 0 0 1 1 1V19H2V7.5a1 1 0 0 1 1-1Z"/><circle cx="12" cy="12.5" r="4"/></symbol>
+ <symbol id="area" viewBox="0 0 48 48"><path d="M5 5h38v38H5zM5 29h13v14m-3-8 20-20m-10 0h10v10M5 17h10V5"/></symbol>
+ <symbol id="outdoor" viewBox="0 0 48 48"><path d="M4 42h40M8 42V23m32 19V23M4 23h40M16 23v19m8-19v19m8-19v19M17 17a7 7 0 0 1 14 0M24 3v3M10 17h3m22 0h3M14 7l2 2m18-2-2 2"/></symbol>
+ <symbol id="people" viewBox="0 0 48 48"><circle cx="22" cy="14" r="7"/><path d="M8 40v-4a14 14 0 0 1 28 0v4M34 7a7 7 0 0 1 0 14m4 4q7 4 7 13M10 8a7 7 0 0 0 0 12m-2 5q-6 4-6 13"/></symbol>
+ <symbol id="height" viewBox="0 0 48 48"><path d="M6 4h36M6 44h36M24 10v28m-7-21 7-7 7 7m-14 14 7 7 7-7"/></symbol>
+</svg>
+<header>
+ <div class="wrap align">
+  <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>Пушкина, 46</a>
+  <nav aria-label="Разделы" class="nav">
+   <a href="#plan">План офиса</a><a href="#inside">Интерьер</a><a href="#building">Здание</a><a href="#visit">Контакты</a>
+  </nav>
+ </div>
+</header>
+<main>
+ <div class="wrap">
+  <section class="hero" aria-label="Офис на продажу">
+   <div class="intro">
+    <p class="eyebrow">Продажа от собственника</p>
+    <h1>Офис в центре<br>Казани</h1>
+    <p class="address"><svg class="icon"><use href="#location"/></svg>Пушкина, 46 · 4-й этаж из 6</p>
+    <div class="steps">
+     <a class="action" href="#visit">Записаться на показ<svg class="icon"><use href="#diagonal"/></svg></a>
+     <a class="jump" href="#plan">План офиса<svg class="icon"><use href="#down"/></svg></a>
+    </div>
+   </div>
+   <div class="viewer" id="cover" role="region" aria-label="Фотографии офиса">
+    <img src="foto/0206.webp" alt="Большой зал с кирпичной стеной и стеклянной перегородкой" fetchpriority="high">
+    <button class="round expand" aria-label="Развернуть фото"><svg class="icon"><use href="#large"/></svg></button>
+    <div class="align photo-bar">
+     <div class="caption" aria-live="polite"><span class="count"></span><span class="title"></span></div>
+     <div class="controls">
+      <button class="round prev" aria-label="Предыдущее фото"><svg class="icon"><use href="#arrow"/></svg></button>
+      <button class="round next" aria-label="Следующее фото"><svg class="icon"><use href="#arrow"/></svg></button>
+     </div>
+    </div>
+   </div>
+  </section>
+  <div class="facts" aria-label="Характеристики офиса">
+   <div class="fact"><svg class="icon"><use href="#area"/></svg><dl><dt>458,4 м²</dt><dd>Площадь офиса</dd></dl></div>
+   <div class="fact"><svg class="icon"><use href="#outdoor"/></svg><dl><dt>23,18 м²</dt><dd>Площадь террасы</dd></dl></div>
+   <div class="fact"><svg class="icon"><use href="#people"/></svg><dl><dt>Около 60</dt><dd>рабочих мест по&nbsp;плану расстановки</dd></dl></div>
+   <div class="fact"><svg class="icon"><use href="#height"/></svg><dl><dt>3,02 м</dt><dd>Высота помещений по&nbsp;техпаспорту</dd></dl></div>
+  </div>
+  <section id="plan" class="section">
+   <div class="section-head align">
+    <div><h2>План офиса</h2><p class="lead">Выберите комнату на плане или в списке, чтобы увидеть её площадь и фото.</p></div>
+    <div class="pick"><select aria-label="Выбрать помещение" id="choose"></select><svg class="icon"><use href="#arrow"/></svg></div>
+   </div>
+   <div class="tour">
+    <div class="drawing">
+     <div class="viewport"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 1600 1295" id="map" role="group" aria-label="План четвёртого этажа">
+
+<polygon class="wall" points="0,360 290,360 290,10 950,10 950,86 1404,86 1404,10 1577,10 1577,780 1397,799 1397,884 1235,884 1235,1113 357,1284 330,940 0,940"/>
+<polygon class="room work" id="room-426" data-name="Большой зал" data-area="176.23" points="383,26 933,26 933,103 1404,103 1404,368 1559,368 1559,640 1248,640 1248,480 1030,480 1030,640 930,640 930,465 698,465 698,512 383,512"/>
+<polygon class="room work" id="room-423" data-name="Левый зал" data-area="55.17" points="12,388 304,388 304,628 326,928 12,928"/>
+<polygon class="room work" id="room-420" data-name="Нижний зал" data-area="49.0" points="355,975 608,975 608,938 733,938 733,970 842,970 842,932 913,932 913,1166 378,1270"/>
+<polygon class="room shared" id="room-408" data-name="Кухня" data-area="20.14" points="924,945 1228,945 1228,1106 924,1164"/>
+<polygon class="room meet" id="room-427" data-name="Переговорная" data-area="12.63" points="707,471 920,471 920,640 707,640"/>
+<polygon class="room meet" id="room-428" data-name="Переговорная" data-area="11.06" points="1036,486 1230,486 1230,640 1036,640"/>
+<polygon class="room meet" id="room-413" data-name="Переговорная" data-area="5.59" points="610,748 706,748 706,733 739,733 739,870 610,870"/>
+<polygon class="room meet" id="room-410" data-name="Кабинка" data-area="2.64" points="843,735 913,735 913,840 843,840"/>
+<polygon class="room meet" id="room-411" data-name="Кабинка" data-area="1.95" points="843,846 913,846 913,923 843,923"/>
+<polygon class="room meet" id="room-425" data-name="Кабинка" data-area="3.07" points="313,26 376,26 376,162 313,162"/>
+<polygon class="room shared" id="room-403" data-name="Гардероб" data-area="9.0" points="924,748 1060,748 1060,935 924,935"/>
+<polygon class="room terrace" id="room-424" data-name="Терраса" data-area="23.18" points="2,50 290,50 290,360 2,360"/>
+<polygon class="room hall" id="room-422" data-name="Коридор" data-area="9.52" points="313,171 374,171 374,626 313,626"/>
+<polygon class="room hall" id="room-421" data-name="Коридор" data-area="14.84" points="383,522 697,522 697,740 610,740 610,626 383,626"/>
+<polygon class="room hall" id="room-409" data-name="Коридор" data-area="5.36" points="697,652 922,652 922,724 697,724"/>
+<polygon class="room hall" id="room-402" data-name="Коридор" data-area="9.35" points="922,652 1228,652 1228,738 922,738"/>
+<polygon class="room hall" id="room-412" data-name="Коридор" data-area="7.58" points="743,724 838,724 838,960 743,960"/>
+<polygon class="room wc" id="room-418" data-name="Санузел" data-area="1.71" points="514,635 600,635 600,690 514,690"/>
+<polygon class="room wc" id="room-417" data-name="Санузел" data-area="1.38" points="514,697 600,697 600,741 514,741"/>
+<polygon class="room wc" id="room-416" data-name="Санузел" data-area="1.82" points="514,748 600,748 600,807 514,807"/>
+<polygon class="room wc" id="room-415" data-name="Санузел" data-area="3.39" points="514,817 600,817 600,928 514,928"/>
+<polygon class="room wc" id="room-414" data-name="Тамбур" data-area="2.26" points="610,879 739,879 739,928 610,928"/>
+<polygon class="room wc" id="room-404" data-name="Умывальная" data-area="3.6" points="1070,748 1124,748 1124,935 1070,935"/>
+<polygon class="room wc" id="room-405" data-name="Санузел" data-area="2.01" points="1134,748 1227,748 1227,808 1134,808"/>
+<polygon class="room wc" id="room-406" data-name="Санузел" data-area="1.65" points="1134,818 1227,818 1227,868 1134,868"/>
+<polygon class="room wc" id="room-407" data-name="Санузел" data-area="1.94" points="1134,878 1227,878 1227,935 1134,935"/>
+<polygon class="room common" id="room-401" data-name="Холл" data-area="7.2" points="1238,650 1385,650 1385,791 1238,791"/>
+<polygon class="room common" id="room-430" data-name="Помещение у входа" data-area="3.4" points="1391,650 1469,650 1469,777 1391,787"/>
+<polygon class="room common" id="room-431" data-name="Подсобное" data-area="3.44" points="1477,650 1559,650 1559,766 1477,776"/>
+<polygon class="room stairs" id="room-419" data-name="Лестница" data-area="16.47" points="328,635 501,635 501,928 351,928"/>
+<polygon class="room stairs" id="room-429" data-name="Лестница" data-area="15.44" points="1422,27 1559,27 1559,350 1422,350"/>
+<rect class="wall-filler" x="1238" y="801" width="143" height="68"/>
+<rect class="door room" x="303" y="545" width="11" height="36"/>
+<rect x="289" y="188" class="room door" width="25" height="90"/>
+<rect class="door room" x="373" y="218" width="11" height="46"/>
+<rect class="door room" x="375" y="115" width="9" height="45"/>
+<rect class="door room" x="404" y="625" width="66" height="11"/>
+<rect class="door room" x="919" y="588" width="12" height="48"/>
+<rect class="door room" x="1029" y="588" width="8" height="48"/>
+<rect class="door room" x="962" y="639" width="52" height="14"/>
+<rect class="door room" x="1227" y="686" width="12" height="46"/>
+<rect class="door room" x="1504" y="639" width="52" height="12"/>
+<rect class="door room" x="1384" y="652" width="8" height="38"/>
+<rect class="door room" x="1003" y="737" width="46" height="12"/>
+<rect class="door room" x="1059" y="817" width="12" height="50"/>
+<rect class="door room" x="1123" y="770" width="12" height="36"/>
+<rect class="door room" x="1123" y="826" width="12" height="34"/>
+<rect class="door room" x="1123" y="884" width="12" height="31"/>
+<rect class="door room" x="1007" y="934" width="53" height="12"/>
+<rect class="door room" x="599" y="652" width="12" height="36"/>
+<rect class="door room" x="560" y="689" width="40" height="9"/>
+<rect class="door room" x="599" y="888" width="12" height="32"/>
+<rect class="door room" x="738" y="826" width="6" height="42"/>
+<rect class="door room" x="738" y="880" width="6" height="35"/>
+<rect class="door room" x="837" y="782" width="7" height="36"/>
+<rect class="door room" x="837" y="882" width="7" height="33"/>
+<rect class="door room" x="768" y="931" width="40" height="40"/>
+<rect class="door room" x="373" y="545" width="11" height="47"/>
+<rect class="door room" x="1458" y="349" width="66" height="20"/>
+<rect class="wall" x="922" y="313" width="24" height="41"/>
+<rect class="wall" x="922" y="354" width="9" height="111"/>
+<rect class="wall" x="899" y="387" width="24" height="41"/>
+<rect class="wall" x="604" y="300" width="17" height="43"/>
+<rect class="wall" x="1240" y="313" width="16" height="41"/>
+<rect class="wall" x="930" y="480" width="16" height="43"/>
+<line class="win" x1="418" y1="18" x2="600" y2="18"/>
+<line class="win" x1="643" y1="18" x2="826" y2="18"/>
+<line class="win" x1="1086" y1="94" x2="1268" y2="94"/>
+<line class="win" x1="1449" y1="18" x2="1533" y2="18"/>
+<line class="win" x1="36" y1="374" x2="260" y2="374"/>
+<line class="win" x1="6" y1="426" x2="6" y2="580"/>
+<line class="win" x1="6" y1="758" x2="6" y2="840"/>
+<line class="win" x1="46" y1="934" x2="132" y2="934"/>
+<line class="win" x1="188" y1="934" x2="273" y2="934"/>
+<line class="win" x1="1568" y1="381" x2="1568" y2="463"/>
+<line class="win" x1="1568" y1="517" x2="1568" y2="600"/>
+<line class="win" x1="952" y1="1163" x2="1038" y2="1146"/>
+<line class="win" x1="1113" y1="1132" x2="1199" y2="1115"/>
+<line class="win" x1="450" y1="1261" x2="534" y2="1245"/>
+<line class="win" x1="617" y1="1229" x2="702" y2="1212"/>
+<line class="win" x1="780" y1="1197" x2="864" y2="1181"/>
+</svg></div>
+     <div class="legend"><span class="dot"></span>Есть фото<span class="dot selected"></span>Ваш выбор
+      <button type="button" class="zoom-toggle" aria-pressed="false" aria-controls="map"><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6"/><path class="plus" d="M10 7v6"/></svg><span>Увеличить</span></button>
+     </div>
+    </div>
+    <div id="detail" aria-live="polite" aria-atomic="true">
+     <div class="empty" hidden><svg class="icon"><use href="#photo"/></svg>Фото будет</div>
+     <div class="viewer" id="room-photo">
+      <img alt="">
+      <button class="round expand" aria-label="Развернуть фото комнаты"><svg class="icon"><use href="#large"/></svg></button>
+      <div class="align photo-bar">
+       <span class="count"></span>
+       <div class="controls">
+        <button class="round prev" aria-label="Предыдущее фото комнаты"><svg class="icon"><use href="#arrow"/></svg></button>
+        <button class="round next" aria-label="Следующее фото комнаты"><svg class="icon"><use href="#arrow"/></svg></button>
+       </div>
+      </div>
+     </div>
+     <div class="info align"><h3 id="name"></h3><span id="size"></span></div>
+     <p id="description"></p>
+     <p class="disclaimer" hidden>Пример расстановки. Мебель в продажу не входит.</p>
+    </div>
+   </div>
+   <p class="fine">На схеме указаны площади по плану расстановки. Площадь офиса по документам составляет 458,4 м². Площадь террасы указана отдельно.</p>
+  </section>
+ </div>
+ <section class="dark section" id="inside">
+  <div class="interior wrap">
+   <figure>
+    <img src="foto/0217.webp" alt="Коридор со стеклянными дверями кабинок и проход в нижний зал">
+    <figcaption>Мебель в продажу не входит</figcaption>
+   </figure>
+   <div>
+    <h2>Как устроен офис</h2>
+    <dl class="specs">
+     <div><dt>Рабочие залы</dt><dd>Окна большого зала выходят на две стороны, левого — на три. В нижний зал ведёт отдельная дверь из коридора.</dd></div>
+     <div><dt>Для встреч</dt><dd>Три переговорные со стеклянными перегородками и три кабинки для звонков.</dd></div>
+     <div><dt>Кондиционеры</dt><dd>Система Dantex VRF с 13 внутренними блоками.</dd></div>
+     <div><dt>Терраса</dt><dd>Из коридора можно выйти на террасу площадью 23,18&nbsp;м².</dd></div>
+     <div><dt>На этаже</dt><dd>Кухня, гардероб и два блока санузлов.</dd></div>
+    </dl>
+   </div>
+  </div>
+ </section>
+ <div class="wrap">
+  <section class="row" id="building">
+   <div><p class="eyebrow">Здание</p><h2>Пушкина, 46</h2></div>
+   <div class="copy">
+    <p>Офис занимает часть четвёртого этажа. В здании шесть этажей общей площадью 3&nbsp;268&nbsp;м².</p>
+    <p>Зданием управляет товарищество собственников недвижимости.</p>
+    <p>В офисе есть арендатор. Офис продаётся без мебели.</p>
+   </div>
+  </section>
+ </div>
+</main>
+<footer id="visit" tabindex="-1">
+ <div class="wrap">
+  <div class="contact">
+   <h2>Записаться на показ</h2>
+   <div>
+    <p class="placeholder">Контакты для записи появятся здесь</p>
+   </div>
+  </div>
+  <div class="end align"><span>Казань, ул. Пушкина, 46</span><a href="#top">Наверх<svg class="icon"><use href="#arrow"/></svg></a></div>
+ </div>
+</footer>
+<dialog aria-label="Просмотр фотографий">
+ <button class="round close" aria-label="Закрыть"><svg class="icon" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+ <img alt="">
+ <div class="align">
+  <div aria-live="polite">
+   <div class="caption"><span class="count"></span><span class="title"></span></div>
+   <p class="disclaimer" hidden>Пример расстановки. Мебель в продажу не входит.</p>
+  </div>
+  <div class="controls">
+   <button class="round prev" aria-label="Предыдущее фото"><svg class="icon"><use href="#arrow"/></svg></button>
+   <button class="round next" aria-label="Следующее фото"><svg class="icon"><use href="#arrow"/></svg></button>
+  </div>
+ </div>
+</dialog>
+<script>
+'use strict';
+const get = selector => document.querySelector(selector);
+const plan = get('#map');
+const choose = get('#choose');
+const dialog = get('dialog');
+const rooms = [...plan.querySelectorAll('polygon[id]')];
+const number = el => el.id.slice(5);
+const area = el => +el.dataset.area ? el.dataset.area.replace('.', ',') + ' м²' : '';
+const photos = {
+  426:[207,206,216,214], 423:[209,212], 420:[208,218,219],
+  421:[210], 412:[217], 411:[220], 408:[215], 403:[211], 415:[213]
+};
+const captions = {
+  206:'Большой зал с кирпичной стеной и стеклянной перегородкой',
+  207:'Большой зал с окнами слева и стеклянной перегородкой справа',
+  208:'Нижний зал со стороны входа', 209:'Левый зал с окнами на три стороны',
+  210:'Проход к левому залу', 211:'Гардероб и проход на кухню',
+  212:'Пример расстановки столов в левом зале',213:'Санузел с раковиной',
+  214:'Столы у окон большого зала',215:'Кухня с обеденным столом',
+  216:'Большой зал с рабочими столами',217:'Коридор с кабинками',
+  218:'Рабочие столы в нижнем зале у окна',219:'Нижний зал со стороны двери',
+  220:'Кабинка для звонков со стеклянной дверью'
+};
+const descriptions = {
+  424:'Выход на террасу из коридора рядом с левым залом.',
+  426:'Окна выходят на две стороны. По плану расстановки здесь 40 рабочих мест.',
+  423:'Окна выходят на три стороны. По плану расстановки здесь 13 рабочих мест.',
+  420:'Из коридора в зал ведёт отдельная дверь. По плану расстановки здесь 10 рабочих мест.',
+  421:'Коридор ведёт в левый зал.',412:'По пути в нижний зал находятся две кабинки для звонков.',
+  411:'Кабинка для звонков рядом с нижним залом.',408:'Вход на кухню через гардероб.',
+  403:'Гардероб у входа в офис.',415:'Санузел рядом с лестницей.'
+};
+const furniture = new Set([209,211,212,214,215,216,217,218,219,220]);
+const pad = n => String(n).padStart(2,'0');
+const cover = get('#cover');
+const detail = get('#room-photo');
+let current = '426';
+let opened;
+const galleries = new Map([[cover,{list:[206,207,208,210],index:0}],[detail,{list:[],index:0}]]);
+function render(view) {
+  const {list,index} = galleries.get(view);
+  const id = list[index];
+  const img = view.querySelector('img');
+  img.src = 'foto/0' + id + '.webp';
+  img.alt = captions[id];
+  view.classList.toggle('portrait',[211,213,217].includes(id));
+  view.querySelector('.count').textContent = list.length===1 ? '' : pad(index+1)+' / '+pad(list.length);
+  view.querySelector('.controls').hidden = list.length===1;
+  if (view===cover) view.querySelector('.title').textContent = ['Большой зал','Большой зал','Нижний зал','Коридор'][index];
+  if (view===detail) {
+    view.classList.toggle('single', list.length===1);
+    get('#detail .disclaimer').hidden = !furniture.has(id);
+  }
+  if (opened===view) {
+    const full = dialog.querySelector('img');
+    full.src = img.src;
+    full.alt = img.alt;
+    dialog.querySelector('.title').textContent = img.alt;
+    dialog.querySelector('.count').textContent = view.querySelector('.count').textContent;
+    dialog.querySelector('.count').hidden = list.length===1;
+    dialog.querySelector('.controls').hidden = list.length===1;
+    dialog.querySelector('.disclaimer').hidden = !furniture.has(id);
+  }
+}
+function move(view,step) {
+  const gallery = galleries.get(view);
+  gallery.index = (gallery.index+step+gallery.list.length)%gallery.list.length;
+  render(view);
+}
+for (const el of [cover,detail,dialog]) {
+  const target = () => el===dialog ? opened : el;
+  el.querySelector('.next').onclick = () => move(target(),1);
+  el.querySelector('.prev').onclick = () => move(target(),-1);
+  el.addEventListener('keydown', event=>{
+    if (event.key==='ArrowLeft'||event.key==='ArrowRight') {
+      event.preventDefault();
+      move(target(),event.key==='ArrowRight'?1:-1);
+    }
+  });
+  let start;
+  el.addEventListener('touchstart',e=>{ start = e.touches.length===1 ? e.touches[0] : null; },{passive:true});
+  el.addEventListener('touchend',e=>{
+    if(!start) return;
+    const dx = e.changedTouches[0].clientX-start.clientX;
+    const dy = e.changedTouches[0].clientY-start.clientY;
+    if (Math.abs(dx)>45 && Math.abs(dx)>2*Math.abs(dy)) move(target(),dx<0?1:-1);
+    start=null;
+  });
+  if (el!==dialog) {
+    el.querySelector('.expand').onclick = () => {
+      opened=el;
+      render(el);
+      dialog.showModal();
+    };
+  }
+}
+dialog.querySelector('.close').onclick=()=>dialog.close();
+dialog.onclose=()=>{opened=null;};
+render(cover);
+
+const spots = {
+  426:[880,202,'Большой зал'],423:[159,637,'Левый зал'],420:[641,1068,'Нижний зал'],
+  408:[1071,1012,'Кухня'],403:[992,842],415:[557,870],411:[878,883],412:[790,828],421:[540,573],
+  424:[143,210,'Терраса'],427:[814,558,'427'],428:[1133,564,'428'],413:[675,805,'413']
+};
+const ns = plan.namespaceURI;
+function draw(parent,type,attr) {
+  const node=document.createElementNS(ns,type);
+  for (const key in attr) node.setAttribute(key,attr[key]);
+  parent.append(node);
+  return node;
+}
+const viewport = get('.viewport');
+const zoom = get('.zoom-toggle');
+function center(el) {
+  if (!viewport.classList.contains('zoom')) return;
+  const box = el.getBBox();
+  const scale = plan.clientWidth/1600;
+  viewport.scrollLeft=(box.x+10+box.width/2)*scale-viewport.clientWidth/2;
+  viewport.scrollTop=(box.y+box.height/2)*scale-viewport.clientHeight/2;
+}
+zoom.onclick=()=>{
+  const active=viewport.classList.toggle('zoom');
+  zoom.setAttribute('aria-pressed',String(active));
+  zoom.querySelector('span').textContent=active?'Весь план':'Увеличить';
+  zoom.querySelector('.plus').style.display=active?'none':'';
+  center(get('#room-'+current));
+};
+function selectRoom(id) {
+  current=id;
+  choose.value=id;
+  const el=get('#room-'+id);
+  rooms.forEach(room=>room.setAttribute('aria-pressed',String(room===el)));
+  plan.querySelectorAll('.tag').forEach(tag=>tag.classList.toggle('chosen',tag.dataset.room===id));
+  get('#name').textContent=el.dataset.name;
+  get('#size').textContent=area(el);
+  get('#description').textContent=descriptions[id] || '';
+  get('#detail .disclaimer').hidden=true;
+  get('.empty').hidden=!!photos[id];
+  detail.hidden=!photos[id];
+  if (photos[id]) {
+    galleries.set(detail,{list:photos[id],index:0});
+    render(detail);
+  } else {
+    detail.querySelector('img').removeAttribute('src');
+    detail.querySelector('img').alt='';
+  }
+}
+for (const room of rooms) {
+  const id=number(room);
+  const label=room.dataset.name+' '+id+' · '+area(room);
+  room.setAttribute('role','button');
+  room.setAttribute('tabindex','0');
+  room.setAttribute('aria-label',label+(photos[id]?', есть фото':', фото будет'));
+  draw(room,'title',{}).textContent=label;
+  room.addEventListener('focus',()=>{ if(room.matches(':focus-visible')) center(room); });
+  room.addEventListener('click',()=>selectRoom(id));
+  room.addEventListener('keydown',e=>{
+    if(e.key==='Enter'||e.key===' ') {
+      e.preventDefault();
+      selectRoom(id);
+    }
+  });
+  if (!spots[id]) continue;
+  const [x,y,text]=spots[id];
+  const tag=draw(plan,'g',{class:'tag'+(['426','420'].includes(id)?' wide':''),'data-room':id,'aria-hidden':'true'});
+  if(photos[id]) {
+    draw(tag,'circle',{cx:x,cy:y,r:text?38:29,class:'pin'});
+    draw(tag,'circle',{cx:x,cy:y,r:10,class:'lens'});
+  }
+  if (id==='424') {
+    draw(tag,'text',{x,y:y-8}).textContent=text;
+    draw(tag,'text',{x,y:y+47,style:'font-size:38px'}).textContent=area(room);
+  } else if (text) {
+    draw(tag,'text',{x,y:y+(photos[id]?93:14)}).textContent=text;
+  }
+}
+function options(){
+  choose.replaceChildren();
+  for(const room of rooms.sort((a,b)=>Number(!!photos[number(b)])-Number(!!photos[number(a)]))) {
+    const id=number(room);
+    choose.add(new Option(room.querySelector('title').textContent,id));
+  }
+  choose.value=current;
+}
+choose.onchange=()=>{
+  selectRoom(choose.value);
+  center(get('#room-'+current));
+};
+options();
+selectRoom(current);
+</script>
+</body>
+</html>
