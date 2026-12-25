@@ -213,6 +213,158 @@ dialog .close:hover{background:white}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .placeholder+.placeholder{margin-top:12px}
+:root{--paper:#f8f7f2;--blue:#162438;--rust:#b4432b}
+header{border:0}.nav a:last-child{font-weight:760;color:var(--rust)}
+.hero{display:grid;grid-template-columns:1fr;padding:0;isolation:isolate;overflow:hidden;border-radius:12px;position:relative;background:#122034}
+.hero #cover{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;z-index:-1}
+#cover img{object-position:50% 61%}
+#cover:after{height:100%;background:linear-gradient(90deg,#091625eb,#0b182b9e 39%,#0c192a14 77%),linear-gradient(0deg,#1019278c,transparent 26%)}
+.hero .intro{color:white;padding:clamp(46px,6vw,116px) 4.6% clamp(110px,9.8vw,165px);pointer-events:none}
+.intro a{pointer-events:auto}
+.intro .eyebrow,.intro .address .icon,.intro .promise,.intro .jump:hover{color:#fff}
+.intro .eyebrow:before{background:#ed8965}
+h1{font-size:clamp(49px,5.25vw,90px);font-weight:580;line-height:1.03}
+.intro .promise{max-width:40ch;font-size:clamp(18px,1.52vw,25px);letter-spacing:-.01em}
+.intro .address{font-size:16px}
+.intro .action{background:#c5492a;border-radius:40px}
+.intro .action:hover{background:var(--rust)}
+.intro .jump:hover{text-decoration:underline}
+#cover .photo-bar{left:4.6%;right:3%;bottom:5%}
+.film{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:18px}
+.film button{display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--line);padding:0 0 12px;font-size:clamp(12px,1.02vw,17px);font-weight:680;transition:border-color .2s}
+.film button[aria-pressed=true],.film button:hover{border-color:var(--rust);color:var(--rust)}
+.film img{width:clamp(42px,4.6vw,76px);aspect-ratio:1.45;object-fit:cover;border-radius:4px}
+.furn{font-size:13px;color:var(--slate);margin:10px 0 24px}
+.terms{align-items:center;gap:4%;grid-template-columns:41% 55%}
+.terms h2{font-size:clamp(40px,3.55vw,62px)}
+.terms .copy{font-size:clamp(16px,1.27vw,21px);margin-top:22px}
+.terms a.map-link{display:inline-block;margin-top:20px}
+.maquette{display:grid;place-items:center;position:relative;border-radius:12px;background:#ebe9e3;overflow:hidden}
+.maquette img{width:100%;transition:transform .4s}
+.maquette span,#enter{background:var(--blue);color:white;padding:12px 21px;border-radius:32px;font-weight:680;font-size:15px}
+.maquette span{position:absolute;bottom:5%}
+.maquette:hover span,#enter:hover{background:var(--rust)}
+@media(prefers-reduced-motion:no-preference){.maquette:hover img{transform:scale(1.04)}}
+.tour{grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:3%}
+.section-head{margin-bottom:20px}
+.modes{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:20px}
+.modes button{padding:11px 22px;background:#e5e6e4;border-radius:28px;font-weight:680;font-size:15px}
+.modes button[aria-pressed=true]{background:var(--blue);color:white}
+.modes button:hover{background:var(--rust);color:white}
+#status:not(:empty){margin-bottom:12px}
+#model{min-width:0}
+#stage{position:relative;isolation:isolate;aspect-ratio:1.35;overflow:hidden;border-radius:8px;background:#ebe9e3}
+#stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab;position:absolute;inset:0}
+#stage canvas:active{cursor:grabbing}#stage canvas:focus-visible{outline-offset:-4px}
+#markers{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#markers button{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);width:32px;height:32px;border-radius:50%;background:var(--blue);border:2px solid white;color:white;font-size:12px;font-weight:750;box-shadow:0 2px 8px #15213450}
+#markers button:hover,#markers button[aria-pressed=true]{background:var(--rust);z-index:1;outline:4px solid #ffffff85}
+.lensbar{position:absolute;top:10px;right:10px;display:flex;gap:5px}
+.lensbar button,.journey button{width:40px;height:40px;font-size:21px;background:#fff;border-radius:50%;box-shadow:0 2px 6px #22303e21}
+.lensbar button:hover,.journey button:hover{color:white;background:var(--blue)}
+#enter{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap}
+.journey{display:flex;align-items:center;margin:14px 0 9px;justify-content:space-between;gap:8px}
+#stop{font-size:15px;font-weight:680;text-align:center}
+#hint{color:var(--slate);font-size:14px}
+#detail .viewer{aspect-ratio:4/3}
+#detail .expand{background:#101c2b95}
+#map .slim text{font-size:24px}
+#map .tag .pin{stroke-width:3;stroke:var(--paper)}
+@media(max-width:1100px){
+.film button{flex-direction:column;gap:5px}.film img{width:100%;aspect-ratio:2.1}
+#stage{aspect-ratio:1.13}.steps{flex-direction:row;align-items:center}
+#markers button{width:26px;height:26px;font-size:11px}
+.legend .desk-toggle,.legend .zoom-toggle{margin:0 6px 0 0}
+}
+@media(max-width:930px){.tour{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.nav{gap:14px}.nav a[href="#building"]{display:none}
+.terms{grid-template-columns:46% 50%}.intro .promise{font-size:17px}
+.drawing{padding:12px}.pick{min-width:245px}.pick select{font-size:14px}
+}
+@media(max-width:760px){
+.tour,.terms{grid-template-columns:100%;gap:20px}
+.nav a[href="#terms"]{display:none}
+.hero{border-radius:0;margin:0 calc(-1 * var(--gutter))}
+.hero .intro{padding:36px var(--gutter) 205px}
+#cover:after{background:linear-gradient(180deg,#081523e8 0%,#0c182cb0 47%,#0b192120 78%,#0d1422cb)}
+#cover img{object-position:57% center}
+#cover .expand{top:auto;bottom:74px;right:18px}
+#cover .photo-bar{bottom:16px;right:16px;left:var(--gutter)}
+h1{font-size:clamp(32px,9.7vw,59px);margin:21px 0 16px}
+.intro .promise{font-size:clamp(15px,4.2vw,19px);margin-bottom:13px}
+.intro .address{font-size:14px}.intro .address .icon{width:17px;height:17px}
+.intro .steps{gap:15px}.intro .jump{font-size:13px}.intro .action{font-size:14px;gap:8px;min-height:46px}
+.film{display:flex;overflow:auto;gap:10px;scrollbar-width:thin;scroll-snap-type:x proximity}
+.film button{flex:0 0 27%;padding-bottom:7px;scroll-snap-align:start}.film img{aspect-ratio:1.65}
+.furn{font-size:12px;margin-bottom:15px}
+.terms h2{font-size:36px}.terms .copy{margin-top:14px}.terms{padding-block:35px}.maquette span{padding:10px 15px;font-size:13px}
+.modes{flex-wrap:nowrap}.modes button{font-size:13px;padding:11px 12px;flex:auto}
+#stage{aspect-ratio:1.02}#enter{font-size:13px;padding:10px 15px}
+#markers button{width:25px;height:25px;font-size:11px}
+#detail{scroll-margin-top:12px}.journey button{flex:none}
+#map .slim text{font-size:24px}
+}
+@media(max-width:370px){:root{--gutter:14px}.intro .jump{font-size:12px}.intro .steps{gap:10px}.intro .action{padding:10px;font-size:13px}.intro .jump .icon{display:none}.modes button{font-size:12px;padding-inline:7px}.film button{flex-basis:34%}.nav a{font-size:13px}}
+h1{letter-spacing:-.035em;word-spacing:.015em}
+.hero .intro{padding-bottom:clamp(110px,9vw,160px)}
+.intro .action{font-weight:720}
+#model small{display:block;font-size:13px;text-align:left;margin-top:8px;color:var(--slate)}
+#markers button{width:24px;height:24px;font-size:0}
+#markers button:after{content:'';background:white;border-radius:50%;width:6px;height:6px;display:block;position:absolute;inset:0;margin:auto}
+#markers button[aria-pressed=true]{width:30px;height:30px}
+#model .lensbar button{border:1px solid #0001}
+#hint{min-height:2.9em}
+#model #stop{font-variant-numeric:tabular-nums}
+#detail .empty{aspect-ratio:2.6}
+.terms figure{min-width:0}
+.terms figcaption{color:var(--slate);font-size:13px;line-height:1.45;margin:10px 0}
+#detail .info{flex-wrap:wrap}
+#detail .info h3{flex:1 1 175px}
+#visit .placeholder:last-of-type{font-size:16px;margin-top:14px;color:var(--slate)}
+#visit .keep{margin-top:18px;text-decoration:underline;text-underline-offset:5px;color:var(--rust);font-weight:680;padding-block:10px}
+#visit .linktext{overflow-wrap:anywhere}
+@media(max-width:760px){
+h1{font-size:clamp(29px,9.2vw,58px)}
+.hero .intro{padding-bottom:200px}
+#markers button{width:22px;height:22px}
+#markers button[aria-pressed=true]{width:25px;height:25px}
+.modes{position:relative}
+#model #hint{min-height:0}
+#model #stage{aspect-ratio:1}
+#detail{padding-top:0}
+#detail .info{margin-top:14px}
+.intro .steps{gap:17px}
+.intro .action{padding-inline:16px}
+#model #enter{bottom:8px}
+.film button{font-size:clamp(11px,3vw,14px)}
+}
+.intro .jump{padding:12px 0;min-height:46px}
+#markers button{width:30px;height:30px}
+#markers button:before{content:"";position:absolute;inset:-5px}
+#openphoto{position:absolute;top:10px;left:10px;border-radius:28px;background:#172337eb;color:white;min-height:40px;padding:9px 15px;font-size:14px;font-weight:730}
+#model #stop{font-size:14px}
+#stage{border:1px solid #1723370d}
+@media(max-width:760px){
+.film{display:grid;grid-template-columns:repeat(3,1fr);margin-top:13px;gap:10px;overflow:visible}
+.film button{font-size:clamp(11px,3vw,13px);gap:3px}
+.film img{aspect-ratio:2.35}
+#markers button{width:26px;height:26px}
+#markers button:before{inset:-6px}
+#markers button[aria-pressed=true]{width:28px;height:28px}
+#openphoto{font-size:13px;padding:8px 13px}
+}
+@media(max-width:360px){.film button{font-size:10.5px}.intro .steps{gap:14px}}
+#room-link{font-weight:670;color:var(--rust);font-size:14px;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+#room-state{display:block;color:var(--slate);font-size:14px;overflow-wrap:anywhere}
+#stage canvas:focus-visible{outline-color:#b4432b}
+#detail{display:flex;flex-direction:column;align-items:flex-start}
+#detail>*{width:100%}
+#detail #room-link{width:auto;order:2;text-align:left}
+#room-state{order:3}
+#markers button{width:30px;height:30px}
+#markers button:before{inset:-5px}
+@media(max-width:760px){#markers button{width:27px;height:27px}#markers button:before{inset:-5px}}
+
+@media(min-width:761px) and (max-height:850px){#stage{max-height:max(400px,calc(100vh - 194px));width:100%}}
 </style>
 </head>
 <body id="top">
@@ -235,7 +387,7 @@ dialog .close:hover{background:white}
  <div class="wrap align">
   <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg>Пушкина, 46</a>
   <nav aria-label="Разделы" class="nav">
-   <a href="#terms">Условия</a><a href="#plan">План офиса</a><a href="#inside">Об офисе</a><a href="#building">Здание</a><a href="#visit">Контакты</a>
+   <a href="#terms">Условия</a><a href="#plan">План и 3D</a><a href="#inside">Об офисе</a><a href="#building">Здание</a><a href="#visit">Показ ↗</a>
   </nav>
  </div>
 </header>
@@ -244,16 +396,16 @@ dialog .close:hover{background:white}
   <section class="hero" aria-label="Офис на продажу">
    <div class="intro">
     <p class="eyebrow">Продажа от собственника</p>
-    <h1>Офис с&nbsp;арендатором в&nbsp;центре Казани</h1>
-    <p class="promise">Опенспейс с&nbsp;ремонтом, два больших кабинета, три переговорные, кухня и терраса</p>
+    <h1>Офис с террасой<br>в центре Казани</h1>
+    <p class="promise">458,4 м² с арендатором.<br>Своя терраса — 23,18 м².</p>
     <p class="address"><svg class="icon"><use href="#location"/></svg>Пушкина, 46 · 4-й этаж из 6</p>
     <div class="steps">
-     <a class="action" href="#visit">Узнать цену и условия<svg class="icon"><use href="#diagonal"/></svg></a>
-     <a class="jump" href="#plan">План офиса<svg class="icon"><use href="#down"/></svg></a>
+     <a class="action" href="#plan">3D-прогулка<svg class="icon"><use href="#diagonal"/></svg></a>
+     <a class="jump" href="#visit">О показе<svg class="icon"><use href="#down"/></svg></a>
     </div>
    </div>
    <div class="viewer" id="cover" role="region" aria-label="Фотографии офиса">
-    <img src="foto/0206.webp" alt="Опенспейс с кирпичной стеной и стеклянной перегородкой" fetchpriority="high">
+    <img src="foto/24513.webp" alt="Вид на Казань с террасы" fetchpriority="high">
     <button class="round expand" aria-label="Развернуть фото"><svg class="icon"><use href="#large"/></svg></button>
     <div class="align photo-bar">
      <div class="caption" aria-live="polite"><span class="count"></span><span class="title"></span></div>
@@ -264,26 +416,44 @@ dialog .close:hover{background:white}
     </div>
    </div>
   </section>
+  <div class="film" aria-label="Фотографии офиса"></div>
+  <p class="furn">На фото показаны разные варианты расстановки. Мебель в продажу не входит.</p>
   <div class="facts" aria-label="Характеристики офиса">
    <div class="fact"><svg class="icon"><use href="#area"/></svg><dl><dt>458,4 м²</dt><dd>Площадь офиса</dd></dl></div>
    <div class="fact"><svg class="icon"><use href="#outdoor"/></svg><dl><dt>23,18 м²</dt><dd>Площадь террасы</dd></dl></div>
-   <div class="fact"><svg class="icon"><use href="#people"/></svg><dl><dt>63</dt><dd>рабочих места, расстановка есть на&nbsp;плане</dd></dl></div>
+   <div class="fact"><svg class="icon"><use href="#people"/></svg><dl><dt>63</dt><dd>рабочих места по плану расстановки</dd></dl></div>
    <div class="fact"><svg class="icon"><use href="#height"/></svg><dl><dt>3,02 м</dt><dd>Высота помещений по&nbsp;техпаспорту</dd></dl></div>
   </div>
   <section class="row terms" id="terms">
-   <div><p class="eyebrow">Условия</p><h2>Что важно знать</h2></div>
-   <div class="copy">
-    <p><b>Офис продаётся с действующим договором аренды.</b> Арендатор один. При смене собственника договор сохраняется, арендодателем становится покупатель. Обременений нет. Офис подойдёт тем, кто покупает недвижимость для сдачи в&nbsp;аренду. Если он нужен вам для своей компании, спросите о&nbsp;сроке договора.</p>
-    <p><b>Офис продаётся без мебели.</b> Столы и кресла на фото в продажу не входят.</p>
-    <p><b>Цену и условия аренды назовём по телефону.</b></p>
+   <div><p class="eyebrow">Условия продажи</p><h2>В офисе один<br>арендатор</h2>
+    <div class="copy">
+     <p>Договор аренды сохранится после продажи. Вы станете арендодателем. Если ищете офис для своей компании, уточните срок аренды до показа.</p>
+     <p>Обременений нет. Терраса в собственности. Офис продаётся без мебели.</p>
+     <a href="#visit" class="map-link">Что уточнить до показа ↗</a>
+    </div>
    </div>
+   <figure><a class="maquette" href="#plan"><img loading="lazy" src="model/view.webp" alt="Объёмный вид этажа по проекту"><span>Открыть 3D-модель ↗</span></a><figcaption>3D-модель по проекту, может отличаться от помещения. Мебель в продажу не входит.</figcaption></figure>
   </section>
   <section id="plan" class="section">
    <div class="section-head align">
-    <div><h2>План офиса</h2><p class="lead">Выберите комнату на плане или в списке, чтобы увидеть её площадь и фото.</p></div>
+    <div><h2>План офиса</h2><p class="lead">Выберите комнату, чтобы увидеть её площадь и фото.</p></div>
     <div class="pick"><select aria-label="Выбрать помещение" id="choose"></select><svg class="icon"><use href="#arrow"/></svg></div>
    </div>
+   <div class="modes"><button aria-pressed="true" id="flat">План</button><button aria-pressed="false" id="volume">3D-модель</button><button aria-pressed="false" id="walk">Прогулка</button></div>
+   <p id="status" role="status"></p>
    <div class="tour">
+    <div id="model" hidden>
+     <div id="stage">
+      <canvas tabindex="0" aria-label="Модель этажа. Стрелки меняют вид. Плюс и минус меняют масштаб."></canvas>
+      <div id="markers"></div>
+      <div class="lensbar">
+       <button aria-label="Уменьшить" id="less">−</button><button aria-label="Увеличить" id="more">+</button><button aria-label="Вернуть исходный вид" id="homeview">↺</button>
+      </div>
+      <button id="openphoto" hidden>Фото ↗</button><button id="enter"></button>
+     </div>
+     <div class="journey"><button id="before" aria-label="Предыдущее помещение">←</button><span id="stop"></span><button id="after" aria-label="Следующее помещение">→</button></div>
+     <p id="hint"></p>
+    </div>
     <div class="drawing">
      <div class="viewport"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 1600 1295" id="map" role="group" aria-label="План четвёртого этажа">
 
@@ -377,6 +547,7 @@ dialog .close:hover{background:white}
      </div>
     </div>
     <div id="detail" aria-live="polite" aria-atomic="true">
+     <div class="empty" hidden>Фото будет</div>
      <div class="viewer" id="room-photo">
       <img alt="">
       <button class="round expand" aria-label="Развернуть фото комнаты"><svg class="icon"><use href="#large"/></svg></button>
@@ -390,22 +561,24 @@ dialog .close:hover{background:white}
      </div>
      <div class="info align"><h3 id="name"></h3><span id="size"></span></div>
      <p id="description"></p>
+     <button id="room-link">Скопировать ссылку на помещение</button>
+     <span id="room-state" role="status"></span>
      <p class="disclaimer" hidden>Мебель в продажу не входит.</p>
     </div>
    </div>
-   <p class="fine">На схеме показаны площади комнат и расстановка на 63 рабочих места. Площадь офиса по документам составляет 458,4 м². Площадь террасы указана отдельно.</p>
+   <p class="fine">3D-модель по проекту, может отличаться от помещения. Мебель в продажу не входит.<br>На схеме весь этаж, включая лестницы и лифтовый холл. Площади комнат и расстановка на 63 места взяты из проекта 2024 года. По документам офис занимает 458,4 м². Терраса площадью 23,18 м² учитывается отдельно. Границы собственности на схеме не показаны.</p>
   </section>
  </div>
  <section class="dark section" id="inside">
   <div class="interior wrap">
    <figure>
-    <img src="foto/0217.webp" alt="Коридор со стеклянными дверями комнат для звонков и проход к кабинету на 10 мест">
+    <img loading="lazy" src="foto/24524.webp" alt="Коридор со стеклянными дверями комнат для звонков и проход к кабинету на 10 мест">
     <figcaption>Мебель в продажу не входит</figcaption>
    </figure>
    <div>
     <h2>Как устроен офис</h2>
     <dl class="specs">
-     <div><dt>Рабочие места</dt><dd>Опенспейс на 40 мест с окнами на две стороны. Два больших кабинета: 55&nbsp;м² на 13 мест и 49&nbsp;м² на 10 мест.</dd></div>
+     <div><dt>По плану расстановки</dt><dd>Опенспейс на 40 мест с окнами на две стороны. Два больших кабинета — 55&nbsp;м² на 13 мест и 49&nbsp;м² на 10 мест.</dd></div>
      <div><dt>Для встреч</dt><dd>Три переговорные со стеклянными перегородками и три комнаты для звонков.</dd></div>
      <div><dt>Кондиционеры</dt><dd>Система Dantex VRF с 13 внутренними блоками.</dd></div>
      <div><dt>Отделка</dt><dd>В опенспейсе и кабинетах ковролин, открытый потолок и подвесной свет. Одна стена опенспейса кирпичная.</dd></div>
@@ -430,10 +603,11 @@ dialog .close:hover{background:white}
 <footer id="visit" tabindex="-1">
  <div class="wrap">
   <div class="contact">
-   <h2>Узнать цену и записаться на показ</h2>
+   <h2>Показ офиса</h2>
    <div>
-    <p class="placeholder">Назовём цену, расскажем об аренде и договоримся о времени показа.</p>
+    <p class="placeholder">Если покупаете офис для сдачи в аренду, уточните платежи и расходы собственника. Если для своей компании, спросите, когда сможете въехать.</p>
     <p class="placeholder">Контакты для записи появятся здесь</p>
+    <button class="keep">Скопировать ссылку на офис</button><div class="linktext" role="status"></div>
    </div>
   </div>
   <div class="end align"><span>Казань, ул. Пушкина, 46</span><a href="#top">Наверх<svg class="icon"><use href="#arrow"/></svg></a></div>
@@ -463,10 +637,14 @@ const rooms = [...plan.querySelectorAll('polygon[id]')];
 const number = el => el.id.slice(5);
 const area = el => +el.dataset.area ? el.dataset.area.replace('.', ',') + ' м²' : '';
 const photos = {
-  426:[207,206,214,216], 423:[209,212], 420:[208,218,219],
-  421:[210], 412:[217], 411:[220], 408:[215], 403:[211], 415:[213]
+  426:[206,207,24505,214,216], 423:[209,212], 420:[208,24529,218,219],
+  424:[24513,24514],422:[24516],427:[24501],413:[24526,24525],402:[24521],404:[24498],
+  421:[210], 412:[24524,24528,217], 411:[220], 408:[215], 403:[211], 415:[213]
 };
 const captions = {
+  24513:'Вид на Казань с террасы',24514:'Терраса и дверь в офис',24516:'Выход на террасу',24505:'Окна опенспейса',
+  24501:'Переговорная со стеклянной стеной',24526:'Малая переговорная',24525:'Вход в малую переговорную',
+  24521:'Коридор у входа',24524:'Проход между стеклянными перегородками',24528:'Комнаты для звонков',24498:'Умывальная',24529:'Окна кабинета на 10 мест',
   206:'Опенспейс с кирпичной стеной и стеклянной перегородкой',
   207:'Опенспейс с окнами слева и стеклянной перегородкой справа',
   208:'Кабинет на 10 мест со стороны входа', 209:'Кабинет на 13 мест с окнами на три стороны',
@@ -478,6 +656,7 @@ const captions = {
   220:'Комната для звонков со стеклянной дверью'
 };
 const descriptions = {
+  422:'Дверь на террасу рядом со входом в опенспейс.',402:'Коридор рядом с лифтовым холлом.',404:'Умывальная рядом с гардеробом.',
   424:'Терраса рядом с опенспейсом, выход через коридор. На неё смотрит окно кабинета на 13 мест.',
   427:'Стеклянная перегородка выходит в опенспейс.',428:'Стеклянные перегородки выходят в опенспейс. По плану расстановки здесь стол на шесть человек.',
   413:'Небольшая переговорная по пути к кабинету на 10 мест. По плану расстановки здесь стол на четыре человека.',
@@ -486,26 +665,29 @@ const descriptions = {
   423:'Окна выходят на три стороны. По плану расстановки здесь 13 рабочих мест.',
   420:'Из коридора в кабинет ведёт отдельная дверь. По плану расстановки здесь 10 рабочих мест.',
   421:'Коридор ведёт к кабинету на 13 мест.',412:'По пути к кабинету на 10 мест находятся две комнаты для звонков.',
-  411:'Комната для звонков рядом с кабинетом на 10 мест.',408:'Вход на кухню через гардероб.',
+  411:'Комната для звонков рядом с кабинетом на 10 мест.',408:'На кухню можно пройти через гардероб.',
   403:'Гардероб у входа в офис.',415:'Санузел рядом с лестницей.'
 };
-const furniture = new Set([209,211,212,214,215,216,217,218,219,220]);
+const furniture = new Set([209,211,212,214,215,216,217,218,219,220,24501,24513,24514,24525,24526,24528]);
 const pad = n => String(n).padStart(2,'0');
 const cover = get('#cover');
 const detail = get('#room-photo');
 let current = '426';
 let opened;
-const galleries = new Map([[cover,{list:[206,214,218,209,217,215],index:0}],[detail,{list:[],index:0}]]);
+const galleries = new Map([[cover,{list:[24513,206,24501,209,24524,215],index:0}],[detail,{list:[],index:0}]]);
 function render(view) {
   const {list,index} = galleries.get(view);
   const id = list[index];
   const img = view.querySelector('img');
-  img.src = 'foto/0' + id + '.webp';
+  img.src = 'foto/' + String(id).padStart(4,'0') + '.webp';
   img.alt = captions[id];
   view.classList.toggle('portrait',[211,213,217].includes(id));
   view.querySelector('.count').textContent = list.length===1 ? '' : pad(index+1)+' / '+pad(list.length);
   view.querySelector('.controls').hidden = list.length===1;
-  if (view===cover) view.querySelector('.title').textContent = ['Опенспейс','Опенспейс','Кабинет на 10 мест','Кабинет на 13 мест','Коридор с комнатами для звонков','Кухня'][index]+(furniture.has(id)?'. Мебель в продажу не входит':'');
+  if (view===cover) {
+    view.querySelector('.title').textContent=titles[index];
+    get('.film').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(index===i)));
+  }
   if (view===detail) {
     view.classList.toggle('single', list.length===1);
     get('#detail .disclaimer').hidden = !furniture.has(id);
@@ -555,12 +737,19 @@ for (const el of [cover,detail,dialog]) {
 }
 dialog.querySelector('.close').onclick=()=>dialog.close();
 dialog.onclose=()=>{opened=null;};
+const titles=['Терраса','Опенспейс','Переговорная','Кабинет','Коридор','Кухня'];
+galleries.get(cover).list.forEach((n,i)=>{
+  const b=document.createElement('button');
+  b.innerHTML='<img src="foto/thumb/'+n+'.webp" alt="">'+titles[i];
+  b.onclick=()=>{galleries.get(cover).index=i;render(cover)};
+  get('.film').append(b);
+});
 render(cover);
 
 const spots = {
   426:[880,202,'Опенспейс'],423:[159,637,'Кабинет'],420:[641,1068,'Кабинет'],
-  408:[1071,1012,'Кухня'],403:[992,842],415:[557,870],411:[878,883],412:[790,828],421:[540,573],
-  424:[143,210,'Терраса'],427:[814,558,'Переговорная'],428:[1133,564,'Переговорная'],413:[675,805,'']
+  422:[344,230],402:[1120,693],404:[1098,840],408:[1071,1012,'Кухня'],403:[992,842],415:[557,870],411:[878,883],412:[790,828],421:[540,573],
+  424:[143,135,'Терраса'],427:[814,522,'Переговорная'],428:[1133,564,'Переговорная'],413:[675,805,'']
 };
 const ns = plan.namespaceURI;
 function draw(parent,type,attr) {
@@ -587,6 +776,7 @@ zoom.onclick=()=>{
 };
 function selectRoom(id) {
   current=id;
+  get('#room-state').textContent='';
   choose.value=id;
   const el=get('#room-'+id);
   rooms.forEach(room=>room.setAttribute('aria-pressed',String(room===el)));
@@ -595,7 +785,10 @@ function selectRoom(id) {
   get('#size').textContent=area(el);
   get('#description').textContent=descriptions[id] || '';
   get('#detail .disclaimer').hidden=true;
+  get('#room-photo').setAttribute('aria-label',el.dataset.name);
   detail.hidden=!photos[id];
+  get('.empty').hidden=!!photos[id];
+  if(window.office)window.office.select(id);
   if (photos[id]) {
     galleries.set(detail,{list:photos[id],index:0});
     render(detail);
@@ -627,10 +820,10 @@ for (const room of rooms) {
     draw(tag,'circle',{cx:x,cy:y,r:10,class:'lens'});
   }
   if (id==='424') {
-    draw(tag,'text',{x,y:y-8}).textContent=text;
-    draw(tag,'text',{x,y:y+47,style:'font-size:38px'}).textContent=area(room);
+    draw(tag,'text',{x,y:y+96}).textContent=text;
+    draw(tag,'text',{x,y:y+151,style:'font-size:38px'}).textContent=area(room);
   } else if (text) {
-    draw(tag,'text',{x,y:y+(photos[id]?93:14)}).textContent=text;
+    draw(tag,'text',{x,y:y+(photos[id]?(id==='427'?80:93):14)}).textContent=text;
   }
 }
 function options(){
@@ -653,12 +846,90 @@ get('.desk-toggle').onclick=e=>{
 };
 // На узком экране фото ниже плана: после выбора комнаты подводим к нему.
 const reveal=()=>{
-  if(!matchMedia('(max-width:760px)').matches) return;
+  if(get('.drawing').hidden||!matchMedia('(max-width:760px)').matches) return;
   get('#detail').scrollIntoView({block:'center'});
 };
 rooms.forEach(room=>room.addEventListener('click',reveal));
 options();
 selectRoom(current);
+
+const modes = ['flat','volume','walk'];
+const statusLine=get('#status');
+let loadModel, requested;
+function script(src){
+  return new Promise((resolve,reject)=>{
+    const s=document.createElement('script');
+    s.src=src;s.onload=resolve;s.onerror=reject;document.head.append(s);
+  });
+}
+async function mode(kind){
+  requested=kind;
+  statusLine.textContent='';
+  if(kind!=='flat'&&!window.office){
+    try{
+      if(!loadModel){
+        if(!get('#stage canvas').getContext('webgl2',{antialias:innerWidth>760,alpha:true})) throw Error();
+        loadModel=script('model/three.min.js').then(()=>script('model/office.js'));
+      }
+      statusLine.textContent='Открываем модель…';
+      await loadModel;
+      if(!window.office)throw Error();
+      if(requested!==kind)return;
+    }catch{
+      kind='flat';
+      statusLine.textContent='3D недоступно. На плане можно выбрать комнату и открыть фотографии.';
+    }
+  }
+  if(window.office) statusLine.textContent='';
+  get('#plan .lead').textContent=kind==='walk'?'Стрелки под моделью ведут по 13 точкам. Нажмите «Фото», чтобы сравнить с реальным помещением.':kind==='volume'?'Поверните модель и выберите точку. Кнопка «Осмотреться» откроет вид изнутри.':'Выберите комнату, чтобы увидеть её площадь и фото.';
+  get('#model').hidden=kind==='flat';
+  get('.drawing').hidden=kind!=='flat';
+  modes.forEach(m=>get('#'+m).setAttribute('aria-pressed',String(kind===m)));
+  if(window.office){
+    if(kind==='walk'&&!office.hasView(current))selectRoom('402');
+    office.show(kind,current);
+  }
+}
+modes.forEach(m=>get('#'+m).onclick=()=>mode(m));
+async function openTour(kind){
+  if(kind==='walk')selectRoom('402');
+  await mode(kind);
+  if(requested!==kind)return;
+  await new Promise(ok=>requestAnimationFrame(ok));
+  const controls=get('.modes');
+  const bottom=get('.journey').getBoundingClientRect().bottom-get('#plan').getBoundingClientRect().top+24;
+  if(!get('#model').hidden&&bottom>innerHeight){
+    controls.scrollIntoView({block:'start'});
+  }
+}
+get('.maquette').addEventListener('click',()=>openTour('volume'));
+get('.action').addEventListener('click',()=>openTour('walk'));
+
+get('#openphoto').onclick=()=>get('#room-photo .expand').click();
+get('#room-link').onclick=async()=>{
+  const link='https://pushkina46.ru/?room='+current+'#plan';
+  try{
+    await navigator.clipboard.writeText(link);
+    get('#room-state').textContent='Ссылка скопирована';
+  }catch{
+    get('#room-state').textContent=link;
+    window.getSelection().selectAllChildren(get('#room-state'));
+  }
+};
+const deepRoom=new URLSearchParams(location.search).get('room');
+if(rooms.some(e=>number(e)===deepRoom))selectRoom(deepRoom);
+get('.keep').onclick=async()=>{
+  const address='https://pushkina46.ru/';
+  try{
+    await navigator.clipboard.writeText(address);
+    get('.linktext').textContent='Ссылка скопирована';
+  }catch{
+    get('.linktext').textContent=address;
+    const selection=window.getSelection();
+    selection.selectAllChildren(get('.linktext'));
+  }
+};
+
 </script>
 </body>
 </html>
