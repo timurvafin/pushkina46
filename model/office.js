@@ -252,7 +252,7 @@ get('#markers').append(leaders);
 for (const [key,[x,z]] of Object.entries(anchors)){
  const b=document.createElement('button');
  b.textContent='';b.title=get('#room-'+key).dataset.name;
- b.setAttribute('aria-label',b.title+' · '+area(get('#room-'+key)));
+ b.setAttribute('aria-label',b.title+', '+area(get('#room-'+key)));
  b.onclick=()=>pick(key);get('#markers').append(b);const line=document.createElementNS(leaders.namespaceURI,'line');
  line.setAttribute('stroke','#182639');line.setAttribute('stroke-width','1.4');
  leaders.append(line);pins[key]={b,x,z,line};
@@ -335,7 +335,7 @@ function change(next,key){
  get('#openphoto').hidden=!photos[id];
  get('#enter').hidden=!inside()&&!views[id];
  get('#enter').textContent=inside()?'Вид сверху':'Осмотреться';
- get('#stop').textContent=(route.includes(id)?(route.indexOf(id)+1)+' / '+route.length+' · ':'')+get('#room-'+id).dataset.name;
+ get('#stop').textContent=(route.includes(id)?(route.indexOf(id)+1)+' из '+route.length+'. ':'')+get('#room-'+id).dataset.name;
  get('#hint').textContent=inside()?'Ведите пальцем или мышью, чтобы оглядеться. На клавиатуре используйте стрелки.':'Для поворота ведите пальцем или мышью. Для масштаба нажимайте + или −.';
  for(const [key,{b}] of Object.entries(pins))b.setAttribute('aria-pressed',String(key===id));
  for(const [k,mesh] of floors)mesh.material.color.setHex(k===id&&!inside()?0xffab83:0xffffff);
